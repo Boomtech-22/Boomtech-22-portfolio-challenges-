@@ -13,6 +13,9 @@
     margin: 0; 
     padding: 0; 
 }
+html {
+  scroll-behavior: smooth;
+}
 body { 
     font-family: 'Segoe UI', sans-serif; 
     color: var(--text); 
@@ -85,6 +88,18 @@ section {
 }
 
 /* ── Hero ── */
+#hero .hero-text p {
+  background: var(--dark);
+  padding: 0.5rem 1rem;
+  border-radius: 5rem;
+  display: inline-block;
+  border: 1px solid var(--gold);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  box-shadow: inset 0 0 5px rgba(53, 25, 25, 0.2);
+  font-size: 1.25rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
 #hero {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -103,6 +118,10 @@ section {
     color: #ccc; 
     margin-bottom: 2rem; 
 }
+.hero-image-container img {
+  border-radius: 50%;
+  width: 300px;
+}
 
 /* ── Button ── */
 .btn {
@@ -118,11 +137,22 @@ section {
 .btn:hover { 
     opacity: 0.85; 
 }
+.btn-button {
+  display: inline-block;
+  padding: 0.65rem 2rem;
+  margin-left: 1rem;
+  color: var(--gold);
+  font-weight: 700;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.btn-button:hover {
+    opacity: 0.85; 
+}
 
 /* ── Skills grid ── */
-h2 {
-    
-}
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
